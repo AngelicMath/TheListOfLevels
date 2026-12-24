@@ -6,10 +6,10 @@
     "verification": "NA",
     "percentToQualify": 100,
     "password": "Not Copyable",
-    "records": "NONE"
+    "records": []
             "user": "NONE",
             "link": "NA",
             "percent": 100,
-            "hz": 360
-            "description": "easier than sm."
+            "hz": 360,
+            "description": "easier than sm.",
              "CPS": "~25-30+"}
